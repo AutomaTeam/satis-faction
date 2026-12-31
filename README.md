@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.10 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.12 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.10.0/Satis-Faction-0.10-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.12.0/Satis-Faction-0.12-Windows-x64.zip)**
 
 ## Installer
 
@@ -23,6 +23,12 @@ Les Moissonneuses extraient tomates, lait, blé, piments, pommes de terre et cha
 De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent. L'électricité accélère les machines.
 
 ![Le four à pain, relié au Grand Frigo par les convoyeurs](images/usine.webp)
+
+## Construire
+
+L'aperçu s'aligne sur les bâtiments voisins, et une machine posée près d'une autre se relie d'elle-même quand l'article convient. Un convoyeur se trace en deux clics ; un clic sur le sol pose un appui pour tourner ou aller plus loin. Viser une ligne existante permet d'y insérer un répartiteur ou de s'y joindre. Les remparts se posent par rangées.
+
+![Joindre un convoyeur à une ligne existante](images/construction.webp)
 
 ## Les Gloutons
 
@@ -72,9 +78,13 @@ Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'
 | Clic gauche, droit | tirer, repousser |
 | R | arme précédente ; maintenu : roue des armes |
 | E | récolter, utiliser |
-| 1 à 0, molette | choisir un bâtiment |
-| R, X | tourner le bâtiment à poser, démolir |
-| A | copier le bâtiment visé |
+| A | menu de construction |
+| 1 à 0 | barre rapide |
+| Clic gauche | poser ; maintenu : poser une rangée |
+| Molette ou R | tourner le bâtiment à poser |
+| H, T | figer l'aperçu, couper le raccord automatique |
+| X | démolir ; clic maintenu : balayer |
+| Clic molette | copier le bâtiment visé |
 | Y | régler une machine |
 | C, M | radar de gisements, carte |
 | P | statistiques de production |
