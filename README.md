@@ -1,0 +1,81 @@
+# Satis-Faction
+
+Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
+
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.9 (bêta) · gratuit
+
+![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
+
+**[Télécharger le jeu pour Windows (656 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.9.0/Satis-Faction-0.9-Windows-x64.zip)**
+
+## Installer
+
+1. Télécharger l'archive et la décompresser.
+2. Ouvrir le dossier « Satis-Faction » et lancer `Satis-Faction.exe`.
+3. Si Windows affiche « Windows a protégé votre ordinateur », c'est que le jeu n'est pas signé : « Informations complémentaires », puis « Exécuter quand même ».
+
+Il faut Windows 10 ou 11 en 64 bits et environ 2 Go libres le temps de l'installation. Une carte graphique dédiée est conseillée.
+
+## L'usine
+
+Les Moissonneuses extraient tomates, lait, blé, piments, pommes de terre et champignons. Les convoyeurs les mènent aux cuisines, qui en font du fromage, du pain, des pizzas, des frites ou du velouté. Ces plats remplissent le Grand Frigo, honorent les commandes et servent de munitions.
+
+De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent. L'électricité accélère les machines.
+
+![Le four à pain, relié au Grand Frigo par les convoyeurs](images/usine.webp)
+
+## Les Gloutons
+
+Chacun adore un plat, qui compte double, et en déteste un autre.
+
+| Glouton | Adore | Déteste |
+|---|---|---|
+| Basique | Tomate | Baguette |
+| Sauteur | Tomate | Pizza |
+| Rapide | Fromage | Sauce piquante |
+| Gros | Baguette | Fromage |
+| Volant, dès la vague 6 : passe au-dessus des remparts | Pizza | Tomate |
+| Cracheur, dès la vague 8 : attaque à distance | Frites | Velouté |
+| Fouisseur, dès la vague 11 : passe sous les remparts | Velouté | Baguette |
+| Critique Gastronomique, toutes les 5 vagues | Pizza | Sauce piquante |
+
+![Une vague en plein Coup de feu](images/combat.webp)
+
+## Le monde et la Lune
+
+Des réserves cachées, gardées ou non, donnent des étoiles à dépenser en améliorations. La météo change toute seule ; la pluie accélère les récoltes.
+
+Le but : construire le Grille-pain orbital et nourrir la Lune, en cinq services. Plus elle mange, plus les vagues sont dures.
+
+Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'usine, et la difficulté se règle à tout moment.
+
+![Le désert de ketchup](images/monde.webp)
+
+## Commandes (clavier AZERTY)
+
+| Touche | Action |
+|---|---|
+| Z Q S D | se déplacer |
+| Espace | sauter ; maintenu face à un rebord : grimper |
+| Maj, Ctrl | sprint, ruée ; Ctrl maintenu après une ruée : glisser |
+| V | vue à la 1re ou à la 3e personne |
+| Clic gauche, droit | tirer, repousser |
+| E | récolter, utiliser |
+| 1 à 0, molette | choisir un bâtiment |
+| R, X | tourner, démolir |
+| A | copier le bâtiment visé |
+| Y | régler une machine |
+| C, M | radar de gisements, carte |
+| P | statistiques de production |
+| Tab | améliorations |
+| G, F | lancer la vague, Coup de feu |
+
+## À savoir
+
+C'est une bêta : le jeu n'a été essayé que sur un seul ordinateur et l'équilibrage des vagues va encore bouger. Les remarques sont les bienvenues dans les [Issues](https://github.com/AutomaTeam/satis-faction/issues).
+
+Les parties sont enregistrées dans `%USERPROFILE%\AppData\LocalLow\AutomaTeam\Satis-Faction`.
+
+## Crédits
+
+Voir [CREDITS.md](CREDITS.md). Ce dépôt sert à distribuer le jeu ; son code source n'est pas publié.
