@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.9 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.10 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (656 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.9.0/Satis-Faction-0.9-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.10.0/Satis-Faction-0.10-Windows-x64.zip)**
 
 ## Installer
 
@@ -41,9 +41,19 @@ Chacun adore un plat, qui compte double, et en déteste un autre.
 
 ![Une vague en plein Coup de feu](images/combat.webp)
 
+Certaines vagues ont un thème, annoncé à l'avance : essaim, poids lourds, raid aérien, siège, galeries. Lancer une vague en avance rapporte une étoile.
+
+## L'arsenal
+
+Sept armes, une par façon de nourrir : blaster à ketchup, tromblon à fondue, mitrailleuse à frites, fusil à baguettes, lance-disques à pizza, mortier à velouté et lance-piment. Hormis le blaster, elles puisent leurs munitions dans le Grand Frigo.
+
+Les armes et leurs modules s'achètent en étoiles. La puissance, la cadence et le refroidissement se paient avec la nourriture produite. Trois contrats en parallèle rapportent des étoiles.
+
+![L'arsenal : le fusil à baguettes et ses réglages](images/arsenal.webp)
+
 ## Le monde et la Lune
 
-Des réserves cachées, gardées ou non, donnent des étoiles à dépenser en améliorations. La météo change toute seule ; la pluie accélère les récoltes.
+Des réserves cachées, gardées ou non, donnent des étoiles à dépenser en armes et en améliorations. La météo change toute seule ; la pluie accélère les récoltes.
 
 Le but : construire le Grille-pain orbital et nourrir la Lune, en cinq services. Plus elle mange, plus les vagues sont dures.
 
@@ -60,14 +70,15 @@ Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'
 | Maj, Ctrl | sprint, ruée ; Ctrl maintenu après une ruée : glisser |
 | V | vue à la 1re ou à la 3e personne |
 | Clic gauche, droit | tirer, repousser |
+| R | arme précédente ; maintenu : roue des armes |
 | E | récolter, utiliser |
 | 1 à 0, molette | choisir un bâtiment |
-| R, X | tourner, démolir |
+| R, X | tourner le bâtiment à poser, démolir |
 | A | copier le bâtiment visé |
 | Y | régler une machine |
 | C, M | radar de gisements, carte |
 | P | statistiques de production |
-| Tab | améliorations |
+| Tab | carnet : arsenal, améliorations, contrats |
 | G, F | lancer la vague, Coup de feu |
 
 ## À savoir
