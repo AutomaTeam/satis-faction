@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.15 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.17 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (688 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.15.0/Satis-Faction-0.15-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (708 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.17.0/Satis-Faction-0.17-Windows-x64.zip)**
 
 ## Installer
 
@@ -22,7 +22,15 @@ Les Moissonneuses extraient tomates, lait, blé, piments, pommes de terre et cha
 
 De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent. L'électricité accélère les machines.
 
-![Le four à pain, relié au Grand Frigo par les convoyeurs](images/usine.webp)
+Les convoyeurs entrent dans chaque machine par un caisson à rideau, et la mécanique bouge au rythme de la production : on voit d'un coup d'œil ce qui tourne et ce qui attend.
+
+![La saucière, alimentée en tomates et en piments](images/usine.webp)
+
+### La fiche d'un bâtiment
+
+`E` en visant un bâtiment ouvre sa fiche, sans arrêter le jeu : état, débits, convoyeurs raccordés, courant. On peut l'améliorer sur trois niveaux, le réparer, et donner aux cuisines, aux Moissonneuses et aux tourelles un boost d'une minute.
+
+![La fiche du four, boost actif](images/fiche.webp)
 
 ## Construire
 
@@ -63,7 +71,9 @@ Les armes et leurs modules s'achètent en étoiles, et se dévoilent au fil des 
 
 ## Progresser
 
-Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire change cela : ses recherches coûtent des étoiles et des plats, et chacune en dévoile d'autres. Quatre branches : usine, défense, armes, équipement du chef, jusqu'au double saut et au vol plané. Ce qui n'est pas encore accessible reste « inconnu ».
+Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire change cela : ses recherches coûtent des étoiles et des plats, et chacune en dévoile d'autres. Quatre branches : usine, défense, armes, équipement du chef, jusqu'au double saut, au vol plané et à la poêle de glisse, pour surfer quelques secondes à près de deux fois la vitesse de course. Ce qui n'est pas encore accessible reste « inconnu ».
+
+![Surf sur la poêle](images/surf.webp)
 
 Douze mallettes sont dispersées dans le monde. Chacune contient un objet unique au bonus permanent.
 
@@ -73,7 +83,7 @@ Douze mallettes sont dispersées dans le monde. Chacune contient un objet unique
 
 ## À plusieurs
 
-Jusqu'à quatre chefs dans la même usine, depuis l'accueil ou la pause, « Multijoueur ». Stock, étoiles, contrats et bâtiments sont communs, et les vagues grossissent avec l'équipe.
+Jusqu'à quatre chefs dans la même usine, depuis l'accueil ou la pause, « Multijoueur ». Stock, étoiles, contrats et bâtiments sont communs, et les vagues grossissent avec l'équipe. Aucun menu n'arrête la partie.
 
 - Sur le même réseau, la partie de l'hôte apparaît toute seule. Sinon, saisir l'adresse affichée chez l'hôte.
 - Par Internet, l'hôte ouvre le port TCP 47624 sur sa box, ou tout le monde passe par un VPN.
@@ -103,7 +113,8 @@ Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'
 | Clic gauche, droit | tirer, repousser |
 | R | arme précédente ; maintenu : roue des armes |
 | T maintenu | tir chargé |
-| E | récolter, utiliser |
+| E | récolter, utiliser, ouvrir la fiche du bâtiment visé |
+| W | surfer sur la poêle, une fois la recherche faite |
 | A | menu de construction |
 | 1 à 0 | barre rapide |
 | Clic gauche | poser ; maintenu : poser une rangée |
