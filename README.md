@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.13 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.15 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.13.0/Satis-Faction-0.13-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (688 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.15.0/Satis-Faction-0.15-Windows-x64.zip)**
 
 ## Installer
 
@@ -57,9 +57,30 @@ Chacune a son tir chargé, en maintenant `T` : une grosse boule de fondue qui é
 
 ![Le lance-piment face au Critique Gastronomique](images/armes.webp)
 
-Les armes et leurs modules s'achètent en étoiles. La puissance, la cadence et le refroidissement se paient avec la nourriture produite. Trois contrats en parallèle rapportent des étoiles.
+Les armes et leurs modules s'achètent en étoiles, et se dévoilent au fil des paliers. La puissance, la cadence et le refroidissement se paient avec la nourriture produite. Trois contrats en parallèle rapportent des étoiles.
 
 ![L'arsenal : le fusil à baguettes et ses réglages](images/arsenal.webp)
+
+## Progresser
+
+Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire change cela : ses recherches coûtent des étoiles et des plats, et chacune en dévoile d'autres. Quatre branches : usine, défense, armes, équipement du chef, jusqu'au double saut et au vol plané. Ce qui n'est pas encore accessible reste « inconnu ».
+
+Douze mallettes sont dispersées dans le monde. Chacune contient un objet unique au bonus permanent.
+
+![Les recherches, en cours de partie](images/ameliorations.webp)
+
+![Le Laboratoire](images/laboratoire.webp)
+
+## À plusieurs
+
+Jusqu'à quatre chefs dans la même usine, depuis l'accueil ou la pause, « Multijoueur ». Stock, étoiles, contrats et bâtiments sont communs, et les vagues grossissent avec l'équipe.
+
+- Sur le même réseau, la partie de l'hôte apparaît toute seule. Sinon, saisir l'adresse affichée chez l'hôte.
+- Par Internet, l'hôte ouvre le port TCP 47624 sur sa box, ou tout le monde passe par un VPN.
+- Si Windows demande d'autoriser le jeu sur le réseau, l'hôte doit accepter. Tous doivent avoir la même version.
+- La partie est enregistrée chez l'hôte. Chaque invité retrouve sa propre usine en partant.
+
+Le multijoueur n'a été essayé qu'avec quatre jeux ouverts sur un même ordinateur.
 
 ## Le monde et la Lune
 
@@ -89,7 +110,7 @@ Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'
 | Molette ou R | tourner le bâtiment à poser |
 | H, T | en construction : figer l'aperçu, couper le raccord automatique |
 | X | démolir ; clic maintenu : balayer |
-| Clic molette | copier le bâtiment visé |
+| Clic molette | copier le bâtiment visé ; hors construction : signaler un endroit |
 | Y | régler une machine |
 | C, M | radar de gisements, carte |
 | P | statistiques de production |
