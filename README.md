@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.17 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.18 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (708 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.17.0/Satis-Faction-0.17-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (742 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.18.0/Satis-Faction-0.18-Windows-x64.zip)**
 
 ## Installer
 
@@ -20,7 +20,7 @@ Il faut Windows 10 ou 11 en 64 bits et environ 2 Go libres le temps de l'install
 
 Les Moissonneuses extraient tomates, lait, blé, piments, pommes de terre et champignons. Les convoyeurs les mènent aux cuisines, qui en font du fromage, du pain, des pizzas, des frites ou du velouté. Ces plats remplissent le Grand Frigo, honorent les commandes et servent de munitions.
 
-De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent. L'électricité accélère les machines.
+De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent ; on choisit les tâches de chacun. L'électricité accélère les machines.
 
 Les convoyeurs entrent dans chaque machine par un caisson à rideau, et la mécanique bouge au rythme de la production : on voit d'un coup d'œil ce qui tourne et ce qui attend.
 
@@ -37,6 +37,18 @@ Les convoyeurs entrent dans chaque machine par un caisson à rideau, et la méca
 L'aperçu s'aligne sur les bâtiments voisins, et une machine posée près d'une autre se relie d'elle-même quand l'article convient. Un convoyeur se trace en deux clics ; un clic sur le sol pose un appui pour tourner ou aller plus loin. Viser une ligne existante permet d'y insérer un répartiteur ou de s'y joindre. Les remparts se posent par rangées.
 
 ![Joindre un convoyeur à une ligne existante](images/construction.webp)
+
+Un répartiteur intelligent envoie chaque article où l'on veut. Un rehausseur monte une ligne jusqu'à 10 m, et un rack en superpose quatre.
+
+### Murs, plafonds et portes
+
+Les panneaux s'alignent et s'empilent sur une grille de 4 m. Un mur à passage laisse entrer un convoyeur, même posé en travers d'une ligne qui tourne. Les portes s'ouvrent devant les joueurs et les robots, et restent fermées aux Gloutons.
+
+![Une ligne de pizzas sous toit](images/atelier.webp)
+
+Seize teintes, par face et pour le bas des murs. Un bouton repeint toutes les pièces qui se touchent.
+
+![La façade, peinte en deux teintes](images/murs.webp)
 
 ## Les Gloutons
 
@@ -70,6 +82,8 @@ Les armes et leurs modules s'achètent en étoiles, et se dévoilent au fil des 
 ![L'arsenal : le fusil à baguettes et ses réglages](images/arsenal.webp)
 
 ## Progresser
+
+Cinq constructions au départ. Chaque commande livrée au Grand Frigo en ouvre d'autres, et leur prix se paie avec ce que l'usine sait déjà produire. Tomates, blé et lait poussent près du camp ; pommes de terre, cèpes puis piments, de plus en plus loin.
 
 Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire change cela : ses recherches coûtent des étoiles et des plats, et chacune en dévoile d'autres. Quatre branches : usine, défense, armes, équipement du chef, jusqu'au double saut, au vol plané et à la poêle de glisse, pour surfer quelques secondes à près de deux fois la vitesse de course. Ce qui n'est pas encore accessible reste « inconnu ».
 
