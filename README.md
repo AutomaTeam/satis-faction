@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.12 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.13 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.12.0/Satis-Faction-0.12-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (672 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.13.0/Satis-Faction-0.13-Windows-x64.zip)**
 
 ## Installer
 
@@ -53,6 +53,10 @@ Certaines vagues ont un thème, annoncé à l'avance : essaim, poids lourds, rai
 
 Sept armes, une par façon de nourrir : blaster à ketchup, tromblon à fondue, mitrailleuse à frites, fusil à baguettes, lance-disques à pizza, mortier à velouté et lance-piment. Hormis le blaster, elles puisent leurs munitions dans le Grand Frigo.
 
+Chacune a son tir chargé, en maintenant `T` : une grosse boule de fondue qui éclate, 22 frites d'un coup, une pizza qui ricoche neuf fois.
+
+![Le lance-piment face au Critique Gastronomique](images/armes.webp)
+
 Les armes et leurs modules s'achètent en étoiles. La puissance, la cadence et le refroidissement se paient avec la nourriture produite. Trois contrats en parallèle rapportent des étoiles.
 
 ![L'arsenal : le fusil à baguettes et ses réglages](images/arsenal.webp)
@@ -77,12 +81,13 @@ Il n'y a qu'une seule partie, sauvegardée automatiquement. On ne perd jamais l'
 | V | vue à la 1re ou à la 3e personne |
 | Clic gauche, droit | tirer, repousser |
 | R | arme précédente ; maintenu : roue des armes |
+| T maintenu | tir chargé |
 | E | récolter, utiliser |
 | A | menu de construction |
 | 1 à 0 | barre rapide |
 | Clic gauche | poser ; maintenu : poser une rangée |
 | Molette ou R | tourner le bâtiment à poser |
-| H, T | figer l'aperçu, couper le raccord automatique |
+| H, T | en construction : figer l'aperçu, couper le raccord automatique |
 | X | démolir ; clic maintenu : balayer |
 | Clic molette | copier le bâtiment visé |
 | Y | régler une machine |
