@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.19 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.20 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (744 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.19.0/Satis-Faction-0.19-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (744 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.20.0/Satis-Faction-0.20-Windows-x64.zip)**
 
 ## Installer
 
@@ -91,7 +91,7 @@ Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire 
 
 ![Surf sur la poêle](images/surf.webp)
 
-Douze mallettes sont dispersées dans le monde. Chacune contient un objet unique au bonus permanent.
+Douze mallettes sont dispersées dans le monde. Chacune contient un objet unique au bonus permanent. Trois endroits, eux, ne sont signalés nulle part.
 
 ![Les recherches, en cours de partie](images/ameliorations.webp)
 
