@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.18 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.19 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (742 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.18.0/Satis-Faction-0.18-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (744 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.19.0/Satis-Faction-0.19-Windows-x64.zip)**
 
 ## Installer
 
@@ -40,15 +40,17 @@ L'aperçu s'aligne sur les bâtiments voisins, et une machine posée près d'une
 
 Un répartiteur intelligent envoie chaque article où l'on veut. Un rehausseur monte une ligne jusqu'à 10 m, et un rack en superpose quatre.
 
-### Murs, plafonds et portes
+### Sol, murs, plafonds et portes
 
-Les panneaux s'alignent et s'empilent sur une grille de 4 m. Un mur à passage laisse entrer un convoyeur, même posé en travers d'une ligne qui tourne. Les portes s'ouvrent devant les joueurs et les robots, et restent fermées aux Gloutons.
+Les panneaux, pleins ou vitrés, s'alignent et s'empilent sur une grille de 4 m. Une dalle de béton se coule sous l'usine, même déjà en place. Un mur à passage laisse entrer un convoyeur, même posé en travers d'une ligne qui tourne. Les portes s'ouvrent devant les joueurs et les robots, et restent fermées aux Gloutons.
 
 ![Une ligne de pizzas sous toit](images/atelier.webp)
 
-Seize teintes, par face et pour le bas des murs. Un bouton repeint toutes les pièces qui se touchent.
+Seize teintes, pour le sol, les plafonds, chaque face des murs et leur bas. Un bouton repeint toutes les pièces qui se touchent.
 
 ![La façade, peinte en deux teintes](images/murs.webp)
+
+![La même usine, de nuit](images/nuit.webp)
 
 ## Les Gloutons
 
@@ -83,7 +85,7 @@ Les armes et leurs modules s'achètent en étoiles, et se dévoilent au fil des 
 
 ## Progresser
 
-Cinq constructions au départ. Chaque commande livrée au Grand Frigo en ouvre d'autres, et leur prix se paie avec ce que l'usine sait déjà produire. Tomates, blé et lait poussent près du camp ; pommes de terre, cèpes puis piments, de plus en plus loin.
+Cinq constructions au départ. Chaque commande livrée au Grand Frigo en ouvre d'autres, et leur prix se paie avec ce que l'usine sait déjà produire. Tomates, blé et lait poussent près du camp ; pommes de terre, cèpes puis piments, de plus en plus loin. La commande indique ce qui manque : le gisement à exploiter, avec sa distance et sa direction, ou la machine à construire.
 
 Le chef débute lent et saute bas, et l'usine tourne au ralenti. Le Laboratoire change cela : ses recherches coûtent des étoiles et des plats, et chacune en dévoile d'autres. Quatre branches : usine, défense, armes, équipement du chef, jusqu'au double saut, au vol plané et à la poêle de glisse, pour surfer quelques secondes à près de deux fois la vitesse de course. Ce qui n'est pas encore accessible reste « inconnu ».
 
