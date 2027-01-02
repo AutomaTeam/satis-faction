@@ -2,11 +2,11 @@
 
 Un jeu d'usine et de défense en monde ouvert, pour Windows. Des Gloutons affamés arrivent par vagues : ne les combattez pas, **nourrissez-les**. Récoltez, cuisinez, acheminez par convoyeurs, et laissez les tourelles tirer les plats droit dans leur bouche.
 
-Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.20 (bêta) · gratuit
+Édité par **[AutomaTeam](https://automateam.fr/projets/satis-faction/)** · version 0.21 (bêta) · gratuit
 
 ![Un siège : les Gloutons devant les remparts de pain](images/siege.webp)
 
-**[Télécharger le jeu pour Windows (744 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.20.0/Satis-Faction-0.20-Windows-x64.zip)**
+**[Télécharger le jeu pour Windows (746 Mo)](https://github.com/AutomaTeam/satis-faction/releases/download/v0.21.0/Satis-Faction-0.21-Windows-x64.zip)**
 
 ## Installer
 
@@ -19,6 +19,8 @@ Il faut Windows 10 ou 11 en 64 bits et environ 2 Go libres le temps de l'install
 ## L'usine
 
 Les Moissonneuses extraient tomates, lait, blé, piments, pommes de terre et champignons. Les convoyeurs les mènent aux cuisines, qui en font du fromage, du pain, des pizzas, des frites ou du velouté. Ces plats remplissent le Grand Frigo, honorent les commandes et servent de munitions.
+
+Une recherche du Laboratoire, le « Carnet de recettes », donne à chaque machine de cuisine une seconde façon de faire le même plat : du pain aux pommes de terre, un croque aux cèpes, une sauce qui économise les piments. Le choix se fait sur sa fiche.
 
 De petits robots réparent, rebâtissent, ravitaillent les tourelles et récoltent ; on choisit les tâches de chacun. L'électricité accélère les machines.
 
